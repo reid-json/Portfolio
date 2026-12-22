@@ -1,0 +1,824 @@
+{
+  "date": "2026-12-22",
+  "sample": false,
+  "generatedAt": "2026-12-22T11:04:22.984136+00:00",
+  "tone": "Warm, curious, practical. An invitation to explore, not a substitute for the source.",
+  "articles": [
+    {
+      "id": "5b17afb02159",
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "A password is not a second factor",
+      "summary": "A second password still belongs to the same kind of proof: something you know. Multifactor authentication combines different kinds of proof, such as a password and possession of a security key. That distinction is useful when evaluating a service's sign-in options.",
+      "body": [
+        "A second password still belongs to the same kind of proof: something you know. Multifactor authentication combines different kinds of proof, such as a password and possession of a security key. That distinction is useful when evaluating a service's sign-in options.",
+        "Make an inventory of your important accounts. Start with the email account used to reset the others, review its available authentication methods, and store recovery codes somewhere separate from the device you use to sign in. Recovery is part of the design, not an afterthought."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-22/5b17afb02159.svg",
+      "imageAlt": "Original abstract tech illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/about-two-factor-authentication",
+          "site": "GitHub Docs",
+          "title": "About two-factor authentication",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "5b17afb02159-1",
+          "prompt": "Which pairing uses different kinds of authentication factors?",
+          "options": [
+            "Password and security key",
+            "Password and another password",
+            "Two security questions"
+          ],
+          "answer": 0,
+          "explanation": "A second password still belongs to the same kind of proof: something you know. Multifactor authentication combines different kinds of proof, such as a password and possession of a security key. That distinction is useful when evaluating a service's sign-in options. Make an inventory of your important accounts. Start with the email account used to reset the others, review its available authentication methods, and store recovery codes somewhere separate from the device you use to sign in. Recovery is part of the design, not an afterthought."
+        },
+        {
+          "id": "5b17afb02159-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "c2616efe866e",
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "Tech reading desk: APOD: 2026 December 22 \u2013 Stars Dance and Sing with Gaia",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-22",
+      "body": [
+        "On the reading desk: \"APOD: 2026 December 22 \u2013 Stars Dance and Sing with Gaia\". The linked source is dated 2026-12-22. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Separate what was demonstrated from what is promised. Look for the measurement, the comparison, and the constraints before deciding what a new technology changes.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A second password still belongs to the same kind of proof: something you know. Multifactor authentication combines different kinds of proof, such as a password and possession of a security key. That distinction is useful when evaluating a service's sign-in options."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Tech",
+        "reading desk"
+      ],
+      "image": "content/2026-12-22/c2616efe866e.svg",
+      "imageAlt": "Original paper-and-shapes illustration for tech",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+          "site": "Tech source",
+          "title": "APOD: 2026 December 22 \u2013 Stars Dance and Sing with Gaia",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        },
+        {
+          "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/about-two-factor-authentication",
+          "site": "GitHub Docs",
+          "title": "About two-factor authentication",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "c2616efe866e-1",
+          "prompt": "Which pairing uses different kinds of authentication factors?",
+          "options": [
+            "Password and security key",
+            "Password and another password",
+            "Two security questions"
+          ],
+          "answer": 0,
+          "explanation": "A second password still belongs to the same kind of proof: something you know. Multifactor authentication combines different kinds of proof, such as a password and possession of a security key. That distinction is useful when evaluating a service's sign-in options. Make an inventory of your important accounts. Start with the email account used to reset the others, review its available authentication methods, and store recovery codes somewhere separate from the device you use to sign in. Recovery is part of the design, not an afterthought."
+        },
+        {
+          "id": "c2616efe866e-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "3f9db7e606be",
+      "date": "2026-12-22",
+      "category": "coding",
+      "title": "Concept of the Day: a set answers a different question",
+      "summary": "A list records a sequence; a set records membership without duplicates. Choose based on the question your program needs to answer. If you are tracking which articles have been read, membership is usually the important part.",
+      "body": [
+        "A list records a sequence; a set records membership without duplicates. Choose based on the question your program needs to answer. If you are tracking which articles have been read, membership is usually the important part.",
+        "Try adding the same string twice, then inspect the size. Notice that choosing a set does not automatically promise a particular iteration order; that depends on the implementation. State your ordering requirement explicitly before picking a concrete class.",
+        "When reviewing code, look for repeated membership checks and accidental duplicate entries. A good collection choice can express the business rule directly. It does not eliminate the need to think about equality, mutability, or concurrency: those are separate design questions."
+      ],
+      "code": "import java.util.HashSet;\nclass Main {\n  public static void main(String[] args) {\n    var read = new HashSet<String>();\n    read.add(\"morning\");\n    read.add(\"morning\");\n    System.out.println(read.size()); // 1\n  }\n}",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-22/3f9db7e606be.svg",
+      "imageAlt": "Original abstract programming illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Set.html",
+          "site": "Oracle Java",
+          "title": "Set interface",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "tags": [
+        "Programming",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "3f9db7e606be-1",
+          "prompt": "What does a Set prevent?",
+          "options": [
+            "Duplicate elements",
+            "All mutation",
+            "Every kind of ordering"
+          ],
+          "answer": 0,
+          "explanation": "A list records a sequence; a set records membership without duplicates. Choose based on the question your program needs to answer. If you are tracking which articles have been read, membership is usually the important part. Try adding the same string twice, then inspect the size. Notice that choosing a set does not automatically promise a particular iteration order; that depends on the implementation. State your ordering requirement explicitly before picking a concrete class."
+        },
+        {
+          "id": "3f9db7e606be-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "650244d1ea43",
+      "date": "2026-12-22",
+      "category": "coding",
+      "title": "Programming reading desk: Email notification fixes on github.com",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-21",
+      "body": [
+        "On the reading desk: \"Email notification fixes on github.com\". The linked source is dated 2026-12-21. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Read the compatibility notes before changing a working project. Try the smallest example on a separate branch, write down the result, and keep a way to roll back.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A list records a sequence; a set records membership without duplicates. Choose based on the question your program needs to answer. If you are tracking which articles have been read, membership is usually the important part."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Programming",
+        "reading desk"
+      ],
+      "image": "content/2026-12-22/650244d1ea43.svg",
+      "imageAlt": "Original paper-and-shapes illustration for programming",
+      "sources": [
+        {
+          "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+          "site": "Programming source",
+          "title": "Email notification fixes on github.com",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        },
+        {
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Set.html",
+          "site": "Oracle Java",
+          "title": "Set interface",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "650244d1ea43-1",
+          "prompt": "What does a Set prevent?",
+          "options": [
+            "Duplicate elements",
+            "All mutation",
+            "Every kind of ordering"
+          ],
+          "answer": 0,
+          "explanation": "A list records a sequence; a set records membership without duplicates. Choose based on the question your program needs to answer. If you are tracking which articles have been read, membership is usually the important part. Try adding the same string twice, then inspect the size. Notice that choosing a set does not automatically promise a particular iteration order; that depends on the implementation. State your ordering requirement explicitly before picking a concrete class."
+        },
+        {
+          "id": "650244d1ea43-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "844cf31937fb",
+      "date": "2026-12-22",
+      "category": "guitar",
+      "title": "A metronome is a listening partner",
+      "summary": "The click is not a race. It gives you a stable reference against which to hear your own timing. Choose a short phrase you can already play and a pace that leaves room to listen.",
+      "body": [
+        "The click is not a race. It gives you a stable reference against which to hear your own timing. Choose a short phrase you can already play and a pace that leaves room to listen.",
+        "Play a few repetitions, then leave a short silence and return on the beat. If you lose the pulse, reduce the difficulty instead of tightening your hands. Keep a brief note about what felt steady. Stop if practice causes pain; comfortable movement matters more than a faster number."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-22/844cf31937fb.svg",
+      "imageAlt": "Original abstract guitar illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.justinguitar.com/guitar-lessons/meet-the-metronome-b1-403",
+          "site": "JustinGuitar",
+          "title": "Meet the metronome",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "tags": [
+        "Guitar",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "844cf31937fb-1",
+          "prompt": "What is the most useful starting tempo?",
+          "options": [
+            "The fastest possible",
+            "One where you can listen and stay comfortable",
+            "The same tempo for everyone"
+          ],
+          "answer": 1,
+          "explanation": "The click is not a race. It gives you a stable reference against which to hear your own timing. Choose a short phrase you can already play and a pace that leaves room to listen. Play a few repetitions, then leave a short silence and return on the beat. If you lose the pulse, reduce the difficulty instead of tightening your hands. Keep a brief note about what felt steady. Stop if practice causes pain; comfortable movement matters more than a faster number."
+        },
+        {
+          "id": "844cf31937fb-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "6cd07c16ee12",
+      "date": "2026-12-22",
+      "category": "guitar",
+      "title": "Guitar reading desk: The triple-headed Trident Pick may have just evolved the plectrum",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-21",
+      "body": [
+        "On the reading desk: \"The triple-headed Trident Pick may have just evolved the plectrum\". The linked source is dated 2026-12-21. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Turn inspiration into a small practice experiment. Choose one sound or technique, slow it down until it is comfortable, and listen to a recording rather than judging by speed.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: The click is not a race. It gives you a stable reference against which to hear your own timing. Choose a short phrase you can already play and a pace that leaves room to listen."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Guitar",
+        "reading desk"
+      ],
+      "image": "content/2026-12-22/6cd07c16ee12.svg",
+      "imageAlt": "Original paper-and-shapes illustration for guitar",
+      "sources": [
+        {
+          "url": "https://www.guitarworld.com/gear/guitar-picks/trident-pick",
+          "site": "Guitar source",
+          "title": "The triple-headed Trident Pick may have just evolved the plectrum",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        },
+        {
+          "url": "https://www.justinguitar.com/guitar-lessons/meet-the-metronome-b1-403",
+          "site": "JustinGuitar",
+          "title": "Meet the metronome",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "6cd07c16ee12-1",
+          "prompt": "What is the most useful starting tempo?",
+          "options": [
+            "The fastest possible",
+            "One where you can listen and stay comfortable",
+            "The same tempo for everyone"
+          ],
+          "answer": 1,
+          "explanation": "The click is not a race. It gives you a stable reference against which to hear your own timing. Choose a short phrase you can already play and a pace that leaves room to listen. Play a few repetitions, then leave a short silence and return on the beat. If you lose the pulse, reduce the difficulty instead of tightening your hands. Keep a brief note about what felt steady. Stop if practice causes pain; comfortable movement matters more than a faster number."
+        },
+        {
+          "id": "6cd07c16ee12-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "4a230c723b3c",
+      "date": "2026-12-22",
+      "category": "music",
+      "title": "Listen for the bass before the melody",
+      "summary": "On a first listen, melody often takes the spotlight. On a second pass, follow the lowest moving part. Notice whether it shadows the kick drum, sustains across it, or creates a contrasting rhythm.",
+      "body": [
+        "On a first listen, melody often takes the spotlight. On a second pass, follow the lowest moving part. Notice whether it shadows the kick drum, sustains across it, or creates a contrasting rhythm.",
+        "Try describing one section without judging it: sparse bass, repeated notes, a rising line. Then listen for the transition to the next section. This is a reusable listening experiment for your next new release, not a claim that every track uses the same arrangement."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-22/4a230c723b3c.svg",
+      "imageAlt": "Original abstract new music illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://learningmusic.ableton.com/make-basslines/make-basslines.html",
+          "site": "Ableton",
+          "title": "Learning Music: basslines",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "tags": [
+        "New Music",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "4a230c723b3c-1",
+          "prompt": "What is the point of isolating one instrument while listening?",
+          "options": [
+            "To notice its role in the arrangement",
+            "To decide all music is identical",
+            "To ignore the rest forever"
+          ],
+          "answer": 0,
+          "explanation": "On a first listen, melody often takes the spotlight. On a second pass, follow the lowest moving part. Notice whether it shadows the kick drum, sustains across it, or creates a contrasting rhythm. Try describing one section without judging it: sparse bass, repeated notes, a rising line. Then listen for the transition to the next section. This is a reusable listening experiment for your next new release, not a claim that every track uses the same arrangement."
+        },
+        {
+          "id": "4a230c723b3c-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "fed8b81fc48f",
+      "date": "2026-12-22",
+      "category": "music",
+      "title": "New Music reading desk: Chairlift\u2019s Patrick Wimberly Announces New Digital Album Format ALBM",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-21",
+      "body": [
+        "On the reading desk: \"Chairlift\u2019s Patrick Wimberly Announces New Digital Album Format ALBM\". The linked source is dated 2026-12-21. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Listen once without multitasking. Then revisit the arrangement: which instrument establishes the pulse, what changes between sections, and which sound creates the emotional center?",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: On a first listen, melody often takes the spotlight. On a second pass, follow the lowest moving part. Notice whether it shadows the kick drum, sustains across it, or creates a contrasting rhythm."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "New Music",
+        "reading desk"
+      ],
+      "image": "content/2026-12-22/fed8b81fc48f.svg",
+      "imageAlt": "Original paper-and-shapes illustration for new music",
+      "sources": [
+        {
+          "url": "https://stereogum.com/2575902/chairlifts-patrick-wimberly-announces-new-digital-album-format-albm/news/",
+          "site": "New Music source",
+          "title": "Chairlift\u2019s Patrick Wimberly Announces New Digital Album Format ALBM",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        },
+        {
+          "url": "https://learningmusic.ableton.com/make-basslines/make-basslines.html",
+          "site": "Ableton",
+          "title": "Learning Music: basslines",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "fed8b81fc48f-1",
+          "prompt": "What is the point of isolating one instrument while listening?",
+          "options": [
+            "To notice its role in the arrangement",
+            "To decide all music is identical",
+            "To ignore the rest forever"
+          ],
+          "answer": 0,
+          "explanation": "On a first listen, melody often takes the spotlight. On a second pass, follow the lowest moving part. Notice whether it shadows the kick drum, sustains across it, or creates a contrasting rhythm. Try describing one section without judging it: sparse bass, repeated notes, a rising line. Then listen for the transition to the next section. This is a reusable listening experiment for your next new release, not a claim that every track uses the same arrangement."
+        },
+        {
+          "id": "fed8b81fc48f-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "e6c11892ba43",
+      "date": "2026-12-22",
+      "category": "philosophy",
+      "title": "Idea of the Day: understanding before agreement",
+      "summary": "Before deciding whether an argument succeeds, make sure you can explain it fairly. Write its conclusion in one sentence, then list the reasons meant to support it. This is a reading practice, not a quotation from a philosopher.",
+      "body": [
+        "Before deciding whether an argument succeeds, make sure you can explain it fairly. Write its conclusion in one sentence, then list the reasons meant to support it. This is a reading practice, not a quotation from a philosopher.",
+        "Now separate two questions: are the reasons acceptable, and do they support this conclusion? A true premise can still be used in a weak argument. Try inventing a counterexample without caricaturing the author's position.",
+        "For a longer reading session, keep two columns: what the text says, and your response. The distinction makes it easier to notice when a personal association has replaced the original claim. Revisit the strongest version of the argument before writing your final reaction."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-22/e6c11892ba43.svg",
+      "imageAlt": "Original abstract philosophy & reading illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/critical-thinking/",
+          "site": "Stanford Encyclopedia of Philosophy",
+          "title": "Critical thinking",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "tags": [
+        "Philosophy & Reading",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "e6c11892ba43-1",
+          "prompt": "What should come before judging an argument?",
+          "options": [
+            "Explaining it fairly",
+            "Assuming the author is wrong",
+            "Counting its words"
+          ],
+          "answer": 0,
+          "explanation": "Before deciding whether an argument succeeds, make sure you can explain it fairly. Write its conclusion in one sentence, then list the reasons meant to support it. This is a reading practice, not a quotation from a philosopher. Now separate two questions: are the reasons acceptable, and do they support this conclusion? A true premise can still be used in a weak argument. Try inventing a counterexample without caricaturing the author's position."
+        },
+        {
+          "id": "e6c11892ba43-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "02fa58171886",
+      "date": "2026-12-22",
+      "category": "philosophy",
+      "title": "Philosophy & Reading reading desk: AI Generation vs. AI Detection in Philosophical Writing: an Update",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-21",
+      "body": [
+        "On the reading desk: \"AI Generation vs. AI Detection in Philosophical Writing: an Update\". The linked source is dated 2026-12-21. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Write the claim in your own words, identify its strongest reason, and imagine a fair objection. Understanding an argument does not require agreeing with it.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: Before deciding whether an argument succeeds, make sure you can explain it fairly. Write its conclusion in one sentence, then list the reasons meant to support it. This is a reading practice, not a quotation from a philosopher."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Philosophy & Reading",
+        "reading desk"
+      ],
+      "image": "content/2026-12-22/02fa58171886.svg",
+      "imageAlt": "Original paper-and-shapes illustration for philosophy & reading",
+      "sources": [
+        {
+          "url": "https://dailynous.com/2026/12/21/ai-generation-vs-ai-detection-in-philosophical-writing-an-update/",
+          "site": "Philosophy & Reading source",
+          "title": "AI Generation vs. AI Detection in Philosophical Writing: an Update",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/critical-thinking/",
+          "site": "Stanford Encyclopedia of Philosophy",
+          "title": "Critical thinking",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "02fa58171886-1",
+          "prompt": "What should come before judging an argument?",
+          "options": [
+            "Explaining it fairly",
+            "Assuming the author is wrong",
+            "Counting its words"
+          ],
+          "answer": 0,
+          "explanation": "Before deciding whether an argument succeeds, make sure you can explain it fairly. Write its conclusion in one sentence, then list the reasons meant to support it. This is a reading practice, not a quotation from a philosopher. Now separate two questions: are the reasons acceptable, and do they support this conclusion? A true premise can still be used in a weak argument. Try inventing a counterexample without caricaturing the author's position."
+        },
+        {
+          "id": "02fa58171886-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "8d75e9c2f621",
+      "date": "2026-12-22",
+      "category": "health",
+      "title": "Track the training you actually did",
+      "summary": "A training log is a description, not a verdict. Record what you did, how it felt, and any practical barrier you encountered. The purpose is to make the next decision better informed.",
+      "body": [
+        "A training log is a description, not a verdict. Record what you did, how it felt, and any practical barrier you encountered. The purpose is to make the next decision better informed.",
+        "Avoid interpreting one unusually good or bad session as a trend. Look for patterns over time and keep the plan appropriate to your current ability. General public-health guidance does not replace individualized advice, especially when pain, illness, or a medical condition changes what is suitable."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-22/8d75e9c2f621.svg",
+      "imageAlt": "Original abstract training & health illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html",
+          "site": "CDC",
+          "title": "Adult activity guidelines",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "tags": [
+        "Training & Health",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "8d75e9c2f621-1",
+          "prompt": "How should a single difficult workout be interpreted?",
+          "options": [
+            "As proof the entire plan failed",
+            "As one observation, not automatically a trend",
+            "As a reason to ignore pain"
+          ],
+          "answer": 1,
+          "explanation": "A training log is a description, not a verdict. Record what you did, how it felt, and any practical barrier you encountered. The purpose is to make the next decision better informed. Avoid interpreting one unusually good or bad session as a trend. Look for patterns over time and keep the plan appropriate to your current ability. General public-health guidance does not replace individualized advice, especially when pain, illness, or a medical condition changes what is suitable."
+        },
+        {
+          "id": "8d75e9c2f621-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "643d22224585",
+      "date": "2026-12-22",
+      "category": "health",
+      "title": "Training & Health reading desk: Two natural molecules could rival Ozempic with fewer side effects",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-20",
+      "body": [
+        "On the reading desk: \"Two natural molecules could rival Ozempic with fewer side effects\". The linked source is dated 2026-12-20. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Ask who was studied, what was measured, and whether the result applies to your circumstances. One study is a starting point for questions, not a personal training prescription.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A training log is a description, not a verdict. Record what you did, how it felt, and any practical barrier you encountered. The purpose is to make the next decision better informed."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Training & Health",
+        "reading desk"
+      ],
+      "image": "content/2026-12-22/643d22224585.svg",
+      "imageAlt": "Original paper-and-shapes illustration for training & health",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
+          "site": "Training & Health source",
+          "title": "Two natural molecules could rival Ozempic with fewer side effects",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        },
+        {
+          "url": "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html",
+          "site": "CDC",
+          "title": "Adult activity guidelines",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "643d22224585-1",
+          "prompt": "How should a single difficult workout be interpreted?",
+          "options": [
+            "As proof the entire plan failed",
+            "As one observation, not automatically a trend",
+            "As a reason to ignore pain"
+          ],
+          "answer": 1,
+          "explanation": "A training log is a description, not a verdict. Record what you did, how it felt, and any practical barrier you encountered. The purpose is to make the next decision better informed. Avoid interpreting one unusually good or bad session as a trend. Look for patterns over time and keep the plan appropriate to your current ability. General public-health guidance does not replace individualized advice, especially when pain, illness, or a medical condition changes what is suitable."
+        },
+        {
+          "id": "643d22224585-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "7516cb513cc7",
+      "date": "2026-12-22",
+      "category": "anime",
+      "title": "A release date needs a region and a format",
+      "summary": "An announcement can refer to a theatrical opening, a television broadcast, a streaming release, or a physical edition. Those are different events, and availability may also vary by region.",
+      "body": [
+        "An announcement can refer to a theatrical opening, a television broadcast, a streaming release, or a physical edition. Those are different events, and availability may also vary by region.",
+        "Before adding a date to your watch list, locate the official announcement and note the format and territory. If either is unclear, record the uncertainty instead of filling in a guess. This habit makes a personal release calendar more useful than a collection of exciting headlines."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-22/7516cb513cc7.svg",
+      "imageAlt": "Original abstract anime & manga illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.crunchyroll.com/news",
+          "site": "Crunchyroll",
+          "title": "Official anime news",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "tags": [
+        "Anime & Manga",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "7516cb513cc7-1",
+          "prompt": "What should accompany a release date in a useful watch list?",
+          "options": [
+            "Its region and format",
+            "An invented availability promise",
+            "Only a fan's guess"
+          ],
+          "answer": 0,
+          "explanation": "An announcement can refer to a theatrical opening, a television broadcast, a streaming release, or a physical edition. Those are different events, and availability may also vary by region. Before adding a date to your watch list, locate the official announcement and note the format and territory. If either is unclear, record the uncertainty instead of filling in a guess. This habit makes a personal release calendar more useful than a collection of exciting headlines."
+        },
+        {
+          "id": "7516cb513cc7-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "83b4bac08920",
+      "date": "2026-12-22",
+      "category": "anime",
+      "title": "Anime & Manga reading desk: Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-22",
+      "body": [
+        "On the reading desk: \"Not Your Typical Reincarnation Story Webcomic Gets TV Anime\". The linked source is dated 2026-12-22. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Check the region, format, and official announcement before treating a release date as a promise. For recommendations, separate your taste from a claim about universal quality.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: An announcement can refer to a theatrical opening, a television broadcast, a streaming release, or a physical edition. Those are different events, and availability may also vary by region."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Anime & Manga",
+        "reading desk"
+      ],
+      "image": "content/2026-12-22/83b4bac08920.svg",
+      "imageAlt": "Original paper-and-shapes illustration for anime & manga",
+      "sources": [
+        {
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
+          "site": "Anime & Manga source",
+          "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        },
+        {
+          "url": "https://www.crunchyroll.com/news",
+          "site": "Crunchyroll",
+          "title": "Official anime news",
+          "retrievedAt": "2026-12-22T11:04:22.984136+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "83b4bac08920-1",
+          "prompt": "What should accompany a release date in a useful watch list?",
+          "options": [
+            "Its region and format",
+            "An invented availability promise",
+            "Only a fan's guess"
+          ],
+          "answer": 0,
+          "explanation": "An announcement can refer to a theatrical opening, a television broadcast, a streaming release, or a physical edition. Those are different events, and availability may also vary by region. Before adding a date to your watch list, locate the official announcement and note the format and territory. If either is unclear, record the uncertainty instead of filling in a guess. This habit makes a personal release calendar more useful than a collection of exciting headlines."
+        },
+        {
+          "id": "83b4bac08920-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    }
+  ],
+  "conceptId": "3f9db7e606be",
+  "ideaId": "e6c11892ba43"
+}
