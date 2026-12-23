@@ -1,0 +1,822 @@
+{
+  "date": "2026-12-23",
+  "sample": false,
+  "generatedAt": "2026-12-23T11:04:34.235606+00:00",
+  "tone": "Warm, curious, practical. An invitation to explore, not a substitute for the source.",
+  "articles": [
+    {
+      "id": "d97ef082ef55",
+      "date": "2026-12-23",
+      "category": "tech",
+      "title": "Backups are a recovery plan, not a folder",
+      "summary": "A copy on the same computer is convenient, but it shares many of the original's risks. Thinking about backups starts with a concrete question: what would you do if that computer stopped working this morning?",
+      "body": [
+        "A copy on the same computer is convenient, but it shares many of the original's risks. Thinking about backups starts with a concrete question: what would you do if that computer stopped working this morning?",
+        "List the few files you could not easily recreate. Choose a separate backup destination, decide how often it should update, and restore one harmless test file. A successful restore is much stronger evidence than a green checkmark. Keep at least one backup protected from accidental changes to the originals."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-23/d97ef082ef55.svg",
+      "imageAlt": "Original abstract tech illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository",
+          "site": "GitHub Docs",
+          "title": "Backing up a repository",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "d97ef082ef55-1",
+          "prompt": "What is the strongest practical check that a backup is useful?",
+          "options": [
+            "Its folder has a reassuring name",
+            "Restoring a test file successfully",
+            "It is on the same disk"
+          ],
+          "answer": 1,
+          "explanation": "A copy on the same computer is convenient, but it shares many of the original's risks. Thinking about backups starts with a concrete question: what would you do if that computer stopped working this morning? List the few files you could not easily recreate. Choose a separate backup destination, decide how often it should update, and restore one harmless test file. A successful restore is much stronger evidence than a green checkmark. Keep at least one backup protected from accidental changes to the originals."
+        },
+        {
+          "id": "d97ef082ef55-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "607e628d2562",
+      "date": "2026-12-23",
+      "category": "tech",
+      "title": "Tech reading desk: APOD: 2026 December 23 \u2013 The Missing Corpse in SNR G156.2+5.7",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-23",
+      "body": [
+        "On the reading desk: \"APOD: 2026 December 23 \u2013 The Missing Corpse in SNR G156.2+5.7\". The linked source is dated 2026-12-23. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Separate what was demonstrated from what is promised. Look for the measurement, the comparison, and the constraints before deciding what a new technology changes.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A copy on the same computer is convenient, but it shares many of the original's risks. Thinking about backups starts with a concrete question: what would you do if that computer stopped working this morning?"
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Tech",
+        "reading desk"
+      ],
+      "image": "content/2026-12-23/607e628d2562.svg",
+      "imageAlt": "Original paper-and-shapes illustration for tech",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+          "site": "Tech source",
+          "title": "APOD: 2026 December 23 \u2013 The Missing Corpse in SNR G156.2+5.7",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        },
+        {
+          "url": "https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository",
+          "site": "GitHub Docs",
+          "title": "Backing up a repository",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "607e628d2562-1",
+          "prompt": "What is the strongest practical check that a backup is useful?",
+          "options": [
+            "Its folder has a reassuring name",
+            "Restoring a test file successfully",
+            "It is on the same disk"
+          ],
+          "answer": 1,
+          "explanation": "A copy on the same computer is convenient, but it shares many of the original's risks. Thinking about backups starts with a concrete question: what would you do if that computer stopped working this morning? List the few files you could not easily recreate. Choose a separate backup destination, decide how often it should update, and restore one harmless test file. A successful restore is much stronger evidence than a green checkmark. Keep at least one backup protected from accidental changes to the originals."
+        },
+        {
+          "id": "607e628d2562-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "7d9bc97d4198",
+      "date": "2026-12-23",
+      "category": "coding",
+      "title": "Concept of the Day: name the missing value",
+      "summary": "A lookup may return nothing. Treat that possibility as part of the method's contract, rather than as an inconvenient surprise. Optional can make absence visible to a caller.",
+      "body": [
+        "A lookup may return nothing. Treat that possibility as part of the method's contract, rather than as an inconvenient surprise. Optional can make absence visible to a caller.",
+        "Try the example with and without a name. Avoid calling get without checking whether a value exists. Pick a meaningful alternative or handle the empty case deliberately; a silent placeholder can hide a real data problem."
+      ],
+      "code": "import java.util.Optional;\nclass Main {\n  public static void main(String[] args) {\n    Optional<String> name = Optional.empty();\n    System.out.println(name.orElse(\"Reader\"));\n  }\n}",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-23/7d9bc97d4198.svg",
+      "imageAlt": "Original abstract programming illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Optional.html",
+          "site": "Oracle Java",
+          "title": "Optional class",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "tags": [
+        "Programming",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "7d9bc97d4198-1",
+          "prompt": "What does Optional make explicit?",
+          "options": [
+            "A value may be absent",
+            "Every value is a string",
+            "Errors can be ignored"
+          ],
+          "answer": 0,
+          "explanation": "A lookup may return nothing. Treat that possibility as part of the method's contract, rather than as an inconvenient surprise. Optional can make absence visible to a caller. Try the example with and without a name. Avoid calling get without checking whether a value exists. Pick a meaningful alternative or handle the empty case deliberately; a silent placeholder can hide a real data problem."
+        },
+        {
+          "id": "7d9bc97d4198-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "95a94cb2704f",
+      "date": "2026-12-23",
+      "category": "coding",
+      "title": "Programming reading desk: Secret scanning adds a detector for Confluent",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-22",
+      "body": [
+        "On the reading desk: \"Secret scanning adds a detector for Confluent\". The linked source is dated 2026-12-22. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Read the compatibility notes before changing a working project. Try the smallest example on a separate branch, write down the result, and keep a way to roll back.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A lookup may return nothing. Treat that possibility as part of the method's contract, rather than as an inconvenient surprise. Optional can make absence visible to a caller."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Programming",
+        "reading desk"
+      ],
+      "image": "content/2026-12-23/95a94cb2704f.svg",
+      "imageAlt": "Original paper-and-shapes illustration for programming",
+      "sources": [
+        {
+          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+          "site": "Programming source",
+          "title": "Secret scanning adds a detector for Confluent",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        },
+        {
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Optional.html",
+          "site": "Oracle Java",
+          "title": "Optional class",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "95a94cb2704f-1",
+          "prompt": "What does Optional make explicit?",
+          "options": [
+            "A value may be absent",
+            "Every value is a string",
+            "Errors can be ignored"
+          ],
+          "answer": 0,
+          "explanation": "A lookup may return nothing. Treat that possibility as part of the method's contract, rather than as an inconvenient surprise. Optional can make absence visible to a caller. Try the example with and without a name. Avoid calling get without checking whether a value exists. Pick a meaningful alternative or handle the empty case deliberately; a silent placeholder can hide a real data problem."
+        },
+        {
+          "id": "95a94cb2704f-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "7e8fcc0764ec",
+      "date": "2026-12-23",
+      "category": "guitar",
+      "title": "Make one chord change a tiny study",
+      "summary": "A chord change contains several small decisions: which finger moves first, which fingers can stay close to the strings, and whether the new shape arrives together. Isolate one pair rather than racing through an entire song.",
+      "body": [
+        "A chord change contains several small decisions: which finger moves first, which fingers can stay close to the strings, and whether the new shape arrives together. Isolate one pair rather than racing through an entire song.",
+        "Move slowly, listen for clean notes, and release unnecessary pressure between attempts. A short recording can reveal a pause you did not notice while playing. Compare the movement tomorrow at the same pace, not just a higher count."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-23/7e8fcc0764ec.svg",
+      "imageAlt": "Original abstract guitar illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.justinguitar.com/guitar-lessons/one-minute-changes-exercise-b1-110",
+          "site": "JustinGuitar",
+          "title": "One minute changes",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "tags": [
+        "Guitar",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "7e8fcc0764ec-1",
+          "prompt": "Why isolate a single chord change?",
+          "options": [
+            "To examine the movement clearly",
+            "To avoid listening",
+            "To guarantee instant speed"
+          ],
+          "answer": 0,
+          "explanation": "A chord change contains several small decisions: which finger moves first, which fingers can stay close to the strings, and whether the new shape arrives together. Isolate one pair rather than racing through an entire song. Move slowly, listen for clean notes, and release unnecessary pressure between attempts. A short recording can reveal a pause you did not notice while playing. Compare the movement tomorrow at the same pace, not just a higher count."
+        },
+        {
+          "id": "7e8fcc0764ec-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "dd856b93aa1a",
+      "date": "2026-12-23",
+      "category": "guitar",
+      "title": "Guitar reading desk: Fender California Deluxe Monterey E review \u2013 \"The most playable affordable acoustic guitar I've...",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-23",
+      "body": [
+        "On the reading desk: \"Fender California Deluxe Monterey E review \u2013 \"The most playable affordable acoustic guitar I've...\". The linked source is dated 2026-12-23. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Turn inspiration into a small practice experiment. Choose one sound or technique, slow it down until it is comfortable, and listen to a recording rather than judging by speed.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A chord change contains several small decisions: which finger moves first, which fingers can stay close to the strings, and whether the new shape arrives together. Isolate one pair rather than racing through an entire song."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Guitar",
+        "reading desk"
+      ],
+      "image": "content/2026-12-23/dd856b93aa1a.svg",
+      "imageAlt": "Original paper-and-shapes illustration for guitar",
+      "sources": [
+        {
+          "url": "https://www.guitarworld.com/gear/acoustic-guitars/fender-california-deluxe-monterey-e-review",
+          "site": "Guitar source",
+          "title": "Fender California Deluxe Monterey E review \u2013 \"The most playable affordable acoustic guitar I've tried\"",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        },
+        {
+          "url": "https://www.justinguitar.com/guitar-lessons/one-minute-changes-exercise-b1-110",
+          "site": "JustinGuitar",
+          "title": "One minute changes",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "dd856b93aa1a-1",
+          "prompt": "Why isolate a single chord change?",
+          "options": [
+            "To examine the movement clearly",
+            "To avoid listening",
+            "To guarantee instant speed"
+          ],
+          "answer": 0,
+          "explanation": "A chord change contains several small decisions: which finger moves first, which fingers can stay close to the strings, and whether the new shape arrives together. Isolate one pair rather than racing through an entire song. Move slowly, listen for clean notes, and release unnecessary pressure between attempts. A short recording can reveal a pause you did not notice while playing. Compare the movement tomorrow at the same pace, not just a higher count."
+        },
+        {
+          "id": "dd856b93aa1a-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "dfa23f1cd8a5",
+      "date": "2026-12-23",
+      "category": "music",
+      "title": "A drum pattern is a conversation of accents",
+      "summary": "A beat is more than a count of drum hits. Listen for which hits feel emphasized and how the spaces between them affect motion. A nearly empty pattern can still have a strong identity.",
+      "body": [
+        "A beat is more than a count of drum hits. Listen for which hits feel emphasized and how the spaces between them affect motion. A nearly empty pattern can still have a strong identity.",
+        "Tap the pulse while listening, then follow only the snare or clap. Notice whether an accent supports your pulse or pushes against it. Describe the effect before reaching for a genre label. That habit helps you hear what is actually present."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-23/dfa23f1cd8a5.svg",
+      "imageAlt": "Original abstract new music illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://learningmusic.ableton.com/make-beats/make-beats.html",
+          "site": "Ableton",
+          "title": "Learning Music: beats",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "tags": [
+        "New Music",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "dfa23f1cd8a5-1",
+          "prompt": "What can shape the feel of a beat besides the number of hits?",
+          "options": [
+            "Accents and spaces",
+            "Only album length",
+            "Only the artist's name"
+          ],
+          "answer": 0,
+          "explanation": "A beat is more than a count of drum hits. Listen for which hits feel emphasized and how the spaces between them affect motion. A nearly empty pattern can still have a strong identity. Tap the pulse while listening, then follow only the snare or clap. Notice whether an accent supports your pulse or pushes against it. Describe the effect before reaching for a genre label. That habit helps you hear what is actually present."
+        },
+        {
+          "id": "dfa23f1cd8a5-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "74c9e03703ae",
+      "date": "2026-12-23",
+      "category": "music",
+      "title": "New Music reading desk: Another Clubgoer Goes Missing Near Pacha FKA Brooklyn Mirage",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-22",
+      "body": [
+        "On the reading desk: \"Another Clubgoer Goes Missing Near Pacha FKA Brooklyn Mirage\". The linked source is dated 2026-12-22. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Listen once without multitasking. Then revisit the arrangement: which instrument establishes the pulse, what changes between sections, and which sound creates the emotional center?",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A beat is more than a count of drum hits. Listen for which hits feel emphasized and how the spaces between them affect motion. A nearly empty pattern can still have a strong identity."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "New Music",
+        "reading desk"
+      ],
+      "image": "content/2026-12-23/74c9e03703ae.svg",
+      "imageAlt": "Original paper-and-shapes illustration for new music",
+      "sources": [
+        {
+          "url": "https://stereogum.com/2638781/another-clubgoer-goes-missing-near-pacha-fka-brooklyn-mirage/news/",
+          "site": "New Music source",
+          "title": "Another Clubgoer Goes Missing Near Pacha FKA Brooklyn Mirage",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        },
+        {
+          "url": "https://learningmusic.ableton.com/make-beats/make-beats.html",
+          "site": "Ableton",
+          "title": "Learning Music: beats",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "74c9e03703ae-1",
+          "prompt": "What can shape the feel of a beat besides the number of hits?",
+          "options": [
+            "Accents and spaces",
+            "Only album length",
+            "Only the artist's name"
+          ],
+          "answer": 0,
+          "explanation": "A beat is more than a count of drum hits. Listen for which hits feel emphasized and how the spaces between them affect motion. A nearly empty pattern can still have a strong identity. Tap the pulse while listening, then follow only the snare or clap. Notice whether an accent supports your pulse or pushes against it. Describe the effect before reaching for a genre label. That habit helps you hear what is actually present."
+        },
+        {
+          "id": "74c9e03703ae-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "a02c94a67d35",
+      "date": "2026-12-23",
+      "category": "philosophy",
+      "title": "Idea of the Day: what would change your mind?",
+      "summary": "A useful way to examine a belief is to ask what supports it and what evidence might count against it. Confidence and justification are related questions, but they are not the same question.",
+      "body": [
+        "A useful way to examine a belief is to ask what supports it and what evidence might count against it. Confidence and justification are related questions, but they are not the same question.",
+        "Choose a low-stakes belief and write one reason for it. Then describe an observation that would make you reconsider. If you cannot imagine one, investigate whether the claim is too vague to test or belongs to a different kind of inquiry. This is an original reflection prompt, not a historical quotation."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-23/a02c94a67d35.svg",
+      "imageAlt": "Original abstract philosophy & reading illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/epistemology/",
+          "site": "Stanford Encyclopedia of Philosophy",
+          "title": "Epistemology",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "tags": [
+        "Philosophy & Reading",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "a02c94a67d35-1",
+          "prompt": "Which question encourages examining a belief?",
+          "options": [
+            "How can I avoid all disagreement?",
+            "What evidence would make me reconsider?",
+            "Can I repeat it more loudly?"
+          ],
+          "answer": 1,
+          "explanation": "A useful way to examine a belief is to ask what supports it and what evidence might count against it. Confidence and justification are related questions, but they are not the same question. Choose a low-stakes belief and write one reason for it. Then describe an observation that would make you reconsider. If you cannot imagine one, investigate whether the claim is too vague to test or belongs to a different kind of inquiry. This is an original reflection prompt, not a historical quotation."
+        },
+        {
+          "id": "a02c94a67d35-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "8a58bf134848",
+      "date": "2026-12-23",
+      "category": "philosophy",
+      "title": "Philosophy & Reading reading desk: Alvin Plantinga (1932-2026)",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-22",
+      "body": [
+        "On the reading desk: \"Alvin Plantinga (1932-2026)\". The linked source is dated 2026-12-22. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Write the claim in your own words, identify its strongest reason, and imagine a fair objection. Understanding an argument does not require agreeing with it.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A useful way to examine a belief is to ask what supports it and what evidence might count against it. Confidence and justification are related questions, but they are not the same question."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Philosophy & Reading",
+        "reading desk"
+      ],
+      "image": "content/2026-12-23/8a58bf134848.svg",
+      "imageAlt": "Original paper-and-shapes illustration for philosophy & reading",
+      "sources": [
+        {
+          "url": "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/",
+          "site": "Philosophy & Reading source",
+          "title": "Alvin Plantinga (1932-2026)",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/epistemology/",
+          "site": "Stanford Encyclopedia of Philosophy",
+          "title": "Epistemology",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "8a58bf134848-1",
+          "prompt": "Which question encourages examining a belief?",
+          "options": [
+            "How can I avoid all disagreement?",
+            "What evidence would make me reconsider?",
+            "Can I repeat it more loudly?"
+          ],
+          "answer": 1,
+          "explanation": "A useful way to examine a belief is to ask what supports it and what evidence might count against it. Confidence and justification are related questions, but they are not the same question. Choose a low-stakes belief and write one reason for it. Then describe an observation that would make you reconsider. If you cannot imagine one, investigate whether the claim is too vague to test or belongs to a different kind of inquiry. This is an original reflection prompt, not a historical quotation."
+        },
+        {
+          "id": "8a58bf134848-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "08637ec7a460",
+      "date": "2026-12-23",
+      "category": "health",
+      "title": "Recovery starts with noticing the pattern",
+      "summary": "Recovery is easier to discuss when you have observations rather than guesses. A brief sleep note can record bedtime, wake time, and how rested you feel without pretending that one number explains everything.",
+      "body": [
+        "Recovery is easier to discuss when you have observations rather than guesses. A brief sleep note can record bedtime, wake time, and how rested you feel without pretending that one number explains everything.",
+        "Look for a routine you can make more consistent. Avoid using a consumer device reading as a diagnosis. Persistent sleep problems or unusual fatigue deserve a conversation with a qualified clinician; this reading exercise is educational and not medical advice."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-23/08637ec7a460.svg",
+      "imageAlt": "Original abstract training & health illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important",
+          "site": "NHLBI",
+          "title": "Why sleep is important",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "tags": [
+        "Training & Health",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "08637ec7a460-1",
+          "prompt": "What is a reasonable use of a simple sleep log?",
+          "options": [
+            "Diagnosing every medical problem",
+            "Observing patterns to discuss or adjust",
+            "Proving that devices never make mistakes"
+          ],
+          "answer": 1,
+          "explanation": "Recovery is easier to discuss when you have observations rather than guesses. A brief sleep note can record bedtime, wake time, and how rested you feel without pretending that one number explains everything. Look for a routine you can make more consistent. Avoid using a consumer device reading as a diagnosis. Persistent sleep problems or unusual fatigue deserve a conversation with a qualified clinician; this reading exercise is educational and not medical advice."
+        },
+        {
+          "id": "08637ec7a460-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "2e89f005e6ec",
+      "date": "2026-12-23",
+      "category": "health",
+      "title": "Training & Health reading desk: Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-22",
+      "body": [
+        "On the reading desk: \"Stanford scientists discover a surprising seafood that may reverse signs of aging\". The linked source is dated 2026-12-22. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Ask who was studied, what was measured, and whether the result applies to your circumstances. One study is a starting point for questions, not a personal training prescription.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: Recovery is easier to discuss when you have observations rather than guesses. A brief sleep note can record bedtime, wake time, and how rested you feel without pretending that one number explains everything."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Training & Health",
+        "reading desk"
+      ],
+      "image": "content/2026-12-23/2e89f005e6ec.svg",
+      "imageAlt": "Original paper-and-shapes illustration for training & health",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+          "site": "Training & Health source",
+          "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        },
+        {
+          "url": "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important",
+          "site": "NHLBI",
+          "title": "Why sleep is important",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "2e89f005e6ec-1",
+          "prompt": "What is a reasonable use of a simple sleep log?",
+          "options": [
+            "Diagnosing every medical problem",
+            "Observing patterns to discuss or adjust",
+            "Proving that devices never make mistakes"
+          ],
+          "answer": 1,
+          "explanation": "Recovery is easier to discuss when you have observations rather than guesses. A brief sleep note can record bedtime, wake time, and how rested you feel without pretending that one number explains everything. Look for a routine you can make more consistent. Avoid using a consumer device reading as a diagnosis. Persistent sleep problems or unusual fatigue deserve a conversation with a qualified clinician; this reading exercise is educational and not medical advice."
+        },
+        {
+          "id": "2e89f005e6ec-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "b75dd21c9cec",
+      "date": "2026-12-23",
+      "category": "anime",
+      "title": "Keep a spoiler-light recommendation note",
+      "summary": "A recommendation can explain the appeal of a story without recounting its surprises. Focus on tone, pacing, visual style, and the sort of reader who might enjoy it.",
+      "body": [
+        "A recommendation can explain the appeal of a story without recounting its surprises. Focus on tone, pacing, visual style, and the sort of reader who might enjoy it.",
+        "Write two sentences about a series you have actually read. Separate your preference from a factual claim, and check official publisher information for availability. Mark anything that reveals a major turn before sharing the note. Curiosity is a better invitation than a plot summary that removes the discovery."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2026-12-23/b75dd21c9cec.svg",
+      "imageAlt": "Original abstract anime & manga illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.viz.com/shonenjump",
+          "site": "VIZ",
+          "title": "Shonen Jump",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "tags": [
+        "Anime & Manga",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "b75dd21c9cec-1",
+          "prompt": "Which makes a useful spoiler-light recommendation?",
+          "options": [
+            "Tone and appeal without major plot revelations",
+            "Every ending in detail",
+            "A claim that taste is universal"
+          ],
+          "answer": 0,
+          "explanation": "A recommendation can explain the appeal of a story without recounting its surprises. Focus on tone, pacing, visual style, and the sort of reader who might enjoy it. Write two sentences about a series you have actually read. Separate your preference from a factual claim, and check official publisher information for availability. Mark anything that reveals a major turn before sharing the note. Curiosity is a better invitation than a plot summary that removes the discovery."
+        },
+        {
+          "id": "b75dd21c9cec-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "cb1d6ac13856",
+      "date": "2026-12-23",
+      "category": "anime",
+      "title": "Anime & Manga reading desk: Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-23",
+      "body": [
+        "On the reading desk: \"Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut\". The linked source is dated 2026-12-23. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Check the region, format, and official announcement before treating a release date as a promise. For recommendations, separate your taste from a claim about universal quality.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A recommendation can explain the appeal of a story without recounting its surprises. Focus on tone, pacing, visual style, and the sort of reader who might enjoy it."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Anime & Manga",
+        "reading desk"
+      ],
+      "image": "content/2026-12-23/cb1d6ac13856.svg",
+      "imageAlt": "Original paper-and-shapes illustration for anime & manga",
+      "sources": [
+        {
+          "url": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
+          "site": "Anime & Manga source",
+          "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        },
+        {
+          "url": "https://www.viz.com/shonenjump",
+          "site": "VIZ",
+          "title": "Shonen Jump",
+          "retrievedAt": "2026-12-23T11:04:34.235606+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "cb1d6ac13856-1",
+          "prompt": "Which makes a useful spoiler-light recommendation?",
+          "options": [
+            "Tone and appeal without major plot revelations",
+            "Every ending in detail",
+            "A claim that taste is universal"
+          ],
+          "answer": 0,
+          "explanation": "A recommendation can explain the appeal of a story without recounting its surprises. Focus on tone, pacing, visual style, and the sort of reader who might enjoy it. Write two sentences about a series you have actually read. Separate your preference from a factual claim, and check official publisher information for availability. Mark anything that reveals a major turn before sharing the note. Curiosity is a better invitation than a plot summary that removes the discovery."
+        },
+        {
+          "id": "cb1d6ac13856-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    }
+  ],
+  "conceptId": "7d9bc97d4198",
+  "ideaId": "a02c94a67d35"
+}
