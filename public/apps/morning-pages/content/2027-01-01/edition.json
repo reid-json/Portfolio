@@ -1,0 +1,814 @@
+{
+  "date": "2027-01-01",
+  "sample": false,
+  "generatedAt": "2027-01-01T11:04:00.461052+00:00",
+  "tone": "Warm, curious, practical. An invitation to explore, not a substitute for the source.",
+  "articles": [
+    {
+      "id": "2fcd3c8e9e1a",
+      "date": "2027-01-01",
+      "category": "tech",
+      "title": "The web has a memory budget",
+      "summary": "A page can look finished while still feeling slow. Separate the experience into loading useful content, responding to input, and keeping the layout steady. These are different problems, so one number cannot tell the whole story.",
+      "body": [
+        "A page can look finished while still feeling slow. Separate the experience into loading useful content, responding to input, and keeping the layout steady. These are different problems, so one number cannot tell the whole story.",
+        "Open a small website on your phone and notice its first useful moment. Then try it with a slower connection in developer tools. Record one observation before choosing a fix. Removing an unnecessary image or script is often a better first experiment than adding another optimization layer."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-01/2fcd3c8e9e1a.svg",
+      "imageAlt": "Original abstract tech illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://web.dev/articles/vitals",
+          "site": "web.dev",
+          "title": "Web Vitals",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "2fcd3c8e9e1a-1",
+          "prompt": "Why measure several aspects of page performance?",
+          "options": [
+            "Loading, responsiveness, and stability differ",
+            "One number explains every experience",
+            "Images never affect performance"
+          ],
+          "answer": 0,
+          "explanation": "A page can look finished while still feeling slow. Separate the experience into loading useful content, responding to input, and keeping the layout steady. These are different problems, so one number cannot tell the whole story. Open a small website on your phone and notice its first useful moment. Then try it with a slower connection in developer tools. Record one observation before choosing a fix. Removing an unnecessary image or script is often a better first experiment than adding another optimization layer."
+        },
+        {
+          "id": "2fcd3c8e9e1a-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "f4dbb3b399a1",
+      "date": "2027-01-01",
+      "category": "tech",
+      "title": "Tech reading desk: APOD \u2013 2027 January 1: An Atlas of the Southern Summer Sky",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2027-01-01",
+      "body": [
+        "On the reading desk: \"APOD \u2013 2027 January 1: An Atlas of the Southern Summer Sky\". The linked source is dated 2027-01-01. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Separate what was demonstrated from what is promised. Look for the measurement, the comparison, and the constraints before deciding what a new technology changes.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A page can look finished while still feeling slow. Separate the experience into loading useful content, responding to input, and keeping the layout steady. These are different problems, so one number cannot tell the whole story."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Tech",
+        "reading desk"
+      ],
+      "image": "content/2027-01-01/f4dbb3b399a1.svg",
+      "imageAlt": "Original paper-and-shapes illustration for tech",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+          "site": "Tech source",
+          "title": "APOD \u2013 2027 January 1: An Atlas of the Southern Summer Sky",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        },
+        {
+          "url": "https://web.dev/articles/vitals",
+          "site": "web.dev",
+          "title": "Web Vitals",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "f4dbb3b399a1-1",
+          "prompt": "Why measure several aspects of page performance?",
+          "options": [
+            "Loading, responsiveness, and stability differ",
+            "One number explains every experience",
+            "Images never affect performance"
+          ],
+          "answer": 0,
+          "explanation": "A page can look finished while still feeling slow. Separate the experience into loading useful content, responding to input, and keeping the layout steady. These are different problems, so one number cannot tell the whole story. Open a small website on your phone and notice its first useful moment. Then try it with a slower connection in developer tools. Record one observation before choosing a fix. Removing an unnecessary image or script is often a better first experiment than adding another optimization layer."
+        },
+        {
+          "id": "f4dbb3b399a1-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "bbcb5f91e719",
+      "date": "2027-01-01",
+      "category": "coding",
+      "title": "Concept of the Day: keep the input unchanged",
+      "summary": "A transformation is easier to reason about when its input remains available for comparison. JavaScript's map creates a new array from the callback results. That does not mean objects inside it become deeply immutable.",
+      "body": [
+        "A transformation is easier to reason about when its input remains available for comparison. JavaScript's map creates a new array from the callback results. That does not mean objects inside it become deeply immutable.",
+        "Read the example before running it. Predict both arrays, then check your prediction. In larger programs, keeping transformations separate from side effects makes it easier to write small tests and locate the point where data changed."
+      ],
+      "code": "const minutes = [2, 4, 6];\nconst seconds = minutes.map(value => value * 60);\nconsole.log(minutes); // [2, 4, 6]\nconsole.log(seconds); // [120, 240, 360]",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-01/bbcb5f91e719.svg",
+      "imageAlt": "Original abstract programming illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map",
+          "site": "MDN",
+          "title": "Array.prototype.map",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "tags": [
+        "Programming",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "bbcb5f91e719-1",
+          "prompt": "What does map return?",
+          "options": [
+            "Only the original array",
+            "A new array of callback results",
+            "A database connection"
+          ],
+          "answer": 1,
+          "explanation": "A transformation is easier to reason about when its input remains available for comparison. JavaScript's map creates a new array from the callback results. That does not mean objects inside it become deeply immutable. Read the example before running it. Predict both arrays, then check your prediction. In larger programs, keeping transformations separate from side effects makes it easier to write small tests and locate the point where data changed."
+        },
+        {
+          "id": "bbcb5f91e719-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "43ac84ae07f4",
+      "date": "2027-01-01",
+      "category": "coding",
+      "title": "Concept of the Day: a test needs a prediction",
+      "summary": "Running code and seeing output is not yet a test. A test compares an observed result with a stated expectation. Make the expectation precise enough that a plausible mistake would fail it.",
+      "body": [
+        "Running code and seeing output is not yet a test. A test compares an observed result with a stated expectation. Make the expectation precise enough that a plausible mistake would fail it.",
+        "Start with the simplest meaningful case, then add a boundary case and an invalid input. Resist writing assertions that merely repeat the implementation. A useful test describes the contract a future version must preserve."
+      ],
+      "code": "import test from 'node:test';\nimport assert from 'node:assert/strict';\nconst level = xp => Math.floor(xp / 100) + 1;\ntest('level changes at 100 XP', () => {\n  assert.equal(level(99), 1);\n  assert.equal(level(100), 2);\n});",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-01/43ac84ae07f4.svg",
+      "imageAlt": "Original abstract programming illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://nodejs.org/api/test.html",
+          "site": "Node.js",
+          "title": "Test runner",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "tags": [
+        "Programming",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "43ac84ae07f4-1",
+          "prompt": "What turns a run into a useful automated test?",
+          "options": [
+            "Printing a result",
+            "Comparing the result to a precise expectation",
+            "Running it twice"
+          ],
+          "answer": 1,
+          "explanation": "Running code and seeing output is not yet a test. A test compares an observed result with a stated expectation. Make the expectation precise enough that a plausible mistake would fail it. Start with the simplest meaningful case, then add a boundary case and an invalid input. Resist writing assertions that merely repeat the implementation. A useful test describes the contract a future version must preserve."
+        },
+        {
+          "id": "43ac84ae07f4-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "439d8d96b00e",
+      "date": "2027-01-01",
+      "category": "guitar",
+      "title": "Train your ear with a two-note question",
+      "summary": "An interval describes the distance between two pitches. Instead of memorizing a large chart at once, compare just two sounds: repeat the same note, then move to a different one.",
+      "body": [
+        "An interval describes the distance between two pitches. Instead of memorizing a large chart at once, compare just two sounds: repeat the same note, then move to a different one.",
+        "Sing or hum the pair before looking at the fretboard. Describe what you hear in ordinary language, then check the interval name. Keep pitch distance separate from fretboard shape; the same musical relationship can appear in more than one location."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-01/439d8d96b00e.svg",
+      "imageAlt": "Original abstract guitar illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.musictheory.net/lessons/30",
+          "site": "musictheory.net",
+          "title": "Intervals",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "tags": [
+        "Guitar",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "439d8d96b00e-1",
+          "prompt": "What does a musical interval describe?",
+          "options": [
+            "Distance between pitches",
+            "The price of strings",
+            "The length of a guitar cable"
+          ],
+          "answer": 0,
+          "explanation": "An interval describes the distance between two pitches. Instead of memorizing a large chart at once, compare just two sounds: repeat the same note, then move to a different one. Sing or hum the pair before looking at the fretboard. Describe what you hear in ordinary language, then check the interval name. Keep pitch distance separate from fretboard shape; the same musical relationship can appear in more than one location."
+        },
+        {
+          "id": "439d8d96b00e-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "5bc67420ef9c",
+      "date": "2027-01-01",
+      "category": "guitar",
+      "title": "Guitar reading desk: How School of Rock's Rivkah Reyes ended up inspiring a generation of bassists",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2027-01-01",
+      "body": [
+        "On the reading desk: \"How School of Rock's Rivkah Reyes ended up inspiring a generation of bassists\". The linked source is dated 2027-01-01. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Turn inspiration into a small practice experiment. Choose one sound or technique, slow it down until it is comfortable, and listen to a recording rather than judging by speed.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: An interval describes the distance between two pitches. Instead of memorizing a large chart at once, compare just two sounds: repeat the same note, then move to a different one."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Guitar",
+        "reading desk"
+      ],
+      "image": "content/2027-01-01/5bc67420ef9c.svg",
+      "imageAlt": "Original paper-and-shapes illustration for guitar",
+      "sources": [
+        {
+          "url": "https://www.guitarworld.com/artists/bassists/how-rivkah-reyes-ended-up-inspiring-a-generation-of-bassists-in-school-of-rock",
+          "site": "Guitar source",
+          "title": "How School of Rock's Rivkah Reyes ended up inspiring a generation of bassists",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        },
+        {
+          "url": "https://www.musictheory.net/lessons/30",
+          "site": "musictheory.net",
+          "title": "Intervals",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "5bc67420ef9c-1",
+          "prompt": "What does a musical interval describe?",
+          "options": [
+            "Distance between pitches",
+            "The price of strings",
+            "The length of a guitar cable"
+          ],
+          "answer": 0,
+          "explanation": "An interval describes the distance between two pitches. Instead of memorizing a large chart at once, compare just two sounds: repeat the same note, then move to a different one. Sing or hum the pair before looking at the fretboard. Describe what you hear in ordinary language, then check the interval name. Keep pitch distance separate from fretboard shape; the same musical relationship can appear in more than one location."
+        },
+        {
+          "id": "5bc67420ef9c-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "2648b549cfc6",
+      "date": "2027-01-01",
+      "category": "music",
+      "title": "Hear a song as a sequence of rooms",
+      "summary": "A change of section can feel like entering a new room. The melody may stay familiar while texture, register, or rhythmic density changes around it.",
+      "body": [
+        "A change of section can feel like entering a new room. The melody may stay familiar while texture, register, or rhythmic density changes around it.",
+        "Sketch a simple timeline during a second listen. Mark where something enters, leaves, or returns. You do not need to know the official section names to notice contrast and repetition. Compare your sketch with a friend rather than treating one interpretation as the only correct one."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-01/2648b549cfc6.svg",
+      "imageAlt": "Original abstract new music illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://learningmusic.ableton.com/song-structure/song-structure.html",
+          "site": "Ableton",
+          "title": "Learning Music: song structure",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "tags": [
+        "New Music",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "2648b549cfc6-1",
+          "prompt": "What can mark a new section even when the melody stays familiar?",
+          "options": [
+            "A change in texture or density",
+            "The file name alone",
+            "Nothing can"
+          ],
+          "answer": 0,
+          "explanation": "A change of section can feel like entering a new room. The melody may stay familiar while texture, register, or rhythmic density changes around it. Sketch a simple timeline during a second listen. Mark where something enters, leaves, or returns. You do not need to know the official section names to notice contrast and repetition. Compare your sketch with a friend rather than treating one interpretation as the only correct one."
+        },
+        {
+          "id": "2648b549cfc6-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "5d94113f03eb",
+      "date": "2027-01-01",
+      "category": "music",
+      "title": "New Music reading desk: Close Out 2026 With Otto Benson\u2019s Soothing New Album Pocket Loops",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-31",
+      "body": [
+        "On the reading desk: \"Close Out 2026 With Otto Benson\u2019s Soothing New Album Pocket Loops\". The linked source is dated 2026-12-31. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Listen once without multitasking. Then revisit the arrangement: which instrument establishes the pulse, what changes between sections, and which sound creates the emotional center?",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A change of section can feel like entering a new room. The melody may stay familiar while texture, register, or rhythmic density changes around it."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "New Music",
+        "reading desk"
+      ],
+      "image": "content/2027-01-01/5d94113f03eb.svg",
+      "imageAlt": "Original paper-and-shapes illustration for new music",
+      "sources": [
+        {
+          "url": "https://stereogum.com/2575707/close-out-2026-with-otto-bensons-soothing-new-album-pocket-loops/music/",
+          "site": "New Music source",
+          "title": "Close Out 2026 With Otto Benson\u2019s Soothing New Album Pocket Loops",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        },
+        {
+          "url": "https://learningmusic.ableton.com/song-structure/song-structure.html",
+          "site": "Ableton",
+          "title": "Learning Music: song structure",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "5d94113f03eb-1",
+          "prompt": "What can mark a new section even when the melody stays familiar?",
+          "options": [
+            "A change in texture or density",
+            "The file name alone",
+            "Nothing can"
+          ],
+          "answer": 0,
+          "explanation": "A change of section can feel like entering a new room. The melody may stay familiar while texture, register, or rhythmic density changes around it. Sketch a simple timeline during a second listen. Mark where something enters, leaves, or returns. You do not need to know the official section names to notice contrast and repetition. Compare your sketch with a friend rather than treating one interpretation as the only correct one."
+        },
+        {
+          "id": "5d94113f03eb-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "05aaf3a84a8a",
+      "date": "2027-01-01",
+      "category": "philosophy",
+      "title": "Idea of the Day: read the footnote in your own claim",
+      "summary": "When we call an action good, we may mean several things: a good outcome, a good rule, or the expression of a good character. Naming the perspective helps a disagreement become more precise.",
+      "body": [
+        "When we call an action good, we may mean several things: a good outcome, a good rule, or the expression of a good character. Naming the perspective helps a disagreement become more precise.",
+        "Describe a small everyday decision. Consider the result you want, the rule you might apply, and the habit the decision could reinforce. These lenses need not produce the same answer. Use the disagreement as a question for further reading rather than as proof that ethical reflection is pointless."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-01/05aaf3a84a8a.svg",
+      "imageAlt": "Original abstract philosophy & reading illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+          "site": "Stanford Encyclopedia of Philosophy",
+          "title": "Virtue ethics",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "tags": [
+        "Philosophy & Reading",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "05aaf3a84a8a-1",
+          "prompt": "Why identify the ethical perspective behind a claim?",
+          "options": [
+            "To make the disagreement more precise",
+            "To eliminate every difficult decision",
+            "To prove outcomes never matter"
+          ],
+          "answer": 0,
+          "explanation": "When we call an action good, we may mean several things: a good outcome, a good rule, or the expression of a good character. Naming the perspective helps a disagreement become more precise. Describe a small everyday decision. Consider the result you want, the rule you might apply, and the habit the decision could reinforce. These lenses need not produce the same answer. Use the disagreement as a question for further reading rather than as proof that ethical reflection is pointless."
+        },
+        {
+          "id": "05aaf3a84a8a-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "f516e1fbfce9",
+      "date": "2027-01-01",
+      "category": "philosophy",
+      "title": "Philosophy & Reading reading desk: Philosophers Comment on the US Attack on Cuba",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-31",
+      "body": [
+        "On the reading desk: \"Philosophers Comment on the US Attack on Cuba\". The linked source is dated 2026-12-31. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Write the claim in your own words, identify its strongest reason, and imagine a fair objection. Understanding an argument does not require agreeing with it.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: When we call an action good, we may mean several things: a good outcome, a good rule, or the expression of a good character. Naming the perspective helps a disagreement become more precise."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Philosophy & Reading",
+        "reading desk"
+      ],
+      "image": "content/2027-01-01/f516e1fbfce9.svg",
+      "imageAlt": "Original paper-and-shapes illustration for philosophy & reading",
+      "sources": [
+        {
+          "url": "https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba/",
+          "site": "Philosophy & Reading source",
+          "title": "Philosophers Comment on the US Attack on Cuba",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+          "site": "Stanford Encyclopedia of Philosophy",
+          "title": "Virtue ethics",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "f516e1fbfce9-1",
+          "prompt": "Why identify the ethical perspective behind a claim?",
+          "options": [
+            "To make the disagreement more precise",
+            "To eliminate every difficult decision",
+            "To prove outcomes never matter"
+          ],
+          "answer": 0,
+          "explanation": "When we call an action good, we may mean several things: a good outcome, a good rule, or the expression of a good character. Naming the perspective helps a disagreement become more precise. Describe a small everyday decision. Consider the result you want, the rule you might apply, and the habit the decision could reinforce. These lenses need not produce the same answer. Use the disagreement as a question for further reading rather than as proof that ethical reflection is pointless."
+        },
+        {
+          "id": "f516e1fbfce9-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "08637ec7a460",
+      "date": "2027-01-01",
+      "category": "health",
+      "title": "Recovery starts with noticing the pattern",
+      "summary": "Recovery is easier to discuss when you have observations rather than guesses. A brief sleep note can record bedtime, wake time, and how rested you feel without pretending that one number explains everything.",
+      "body": [
+        "Recovery is easier to discuss when you have observations rather than guesses. A brief sleep note can record bedtime, wake time, and how rested you feel without pretending that one number explains everything.",
+        "Look for a routine you can make more consistent. Avoid using a consumer device reading as a diagnosis. Persistent sleep problems or unusual fatigue deserve a conversation with a qualified clinician; this reading exercise is educational and not medical advice."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-01/08637ec7a460.svg",
+      "imageAlt": "Original abstract training & health illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important",
+          "site": "NHLBI",
+          "title": "Why sleep is important",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "tags": [
+        "Training & Health",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "08637ec7a460-1",
+          "prompt": "What is a reasonable use of a simple sleep log?",
+          "options": [
+            "Diagnosing every medical problem",
+            "Observing patterns to discuss or adjust",
+            "Proving that devices never make mistakes"
+          ],
+          "answer": 1,
+          "explanation": "Recovery is easier to discuss when you have observations rather than guesses. A brief sleep note can record bedtime, wake time, and how rested you feel without pretending that one number explains everything. Look for a routine you can make more consistent. Avoid using a consumer device reading as a diagnosis. Persistent sleep problems or unusual fatigue deserve a conversation with a qualified clinician; this reading exercise is educational and not medical advice."
+        },
+        {
+          "id": "08637ec7a460-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "ed5c88ddb9b6",
+      "date": "2027-01-01",
+      "category": "health",
+      "title": "Training & Health reading desk: Creatine may help build muscle and strength even without exercise",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-13",
+      "body": [
+        "On the reading desk: \"Creatine may help build muscle and strength even without exercise\". The linked source is dated 2026-12-13. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Ask who was studied, what was measured, and whether the result applies to your circumstances. One study is a starting point for questions, not a personal training prescription.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: Recovery is easier to discuss when you have observations rather than guesses. A brief sleep note can record bedtime, wake time, and how rested you feel without pretending that one number explains everything."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Training & Health",
+        "reading desk"
+      ],
+      "image": "content/2027-01-01/ed5c88ddb9b6.svg",
+      "imageAlt": "Original paper-and-shapes illustration for training & health",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+          "site": "Training & Health source",
+          "title": "Creatine may help build muscle and strength even without exercise",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        },
+        {
+          "url": "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important",
+          "site": "NHLBI",
+          "title": "Why sleep is important",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "ed5c88ddb9b6-1",
+          "prompt": "What is a reasonable use of a simple sleep log?",
+          "options": [
+            "Diagnosing every medical problem",
+            "Observing patterns to discuss or adjust",
+            "Proving that devices never make mistakes"
+          ],
+          "answer": 1,
+          "explanation": "Recovery is easier to discuss when you have observations rather than guesses. A brief sleep note can record bedtime, wake time, and how rested you feel without pretending that one number explains everything. Look for a routine you can make more consistent. Avoid using a consumer device reading as a diagnosis. Persistent sleep problems or unusual fatigue deserve a conversation with a qualified clinician; this reading exercise is educational and not medical advice."
+        },
+        {
+          "id": "ed5c88ddb9b6-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "2c5459dd46c4",
+      "date": "2027-01-01",
+      "category": "anime",
+      "title": "Notice what the adaptation chooses to emphasize",
+      "summary": "A printed page and a moving scene organize attention differently. A page lets you choose how long to linger; animation controls duration through movement, sound, and editing.",
+      "body": [
+        "A printed page and a moving scene organize attention differently. A page lets you choose how long to linger; animation controls duration through movement, sound, and editing.",
+        "Compare a small passage you can legally access in both forms. Describe one change in emphasis without immediately calling it an improvement or a failure. An adaptation comparison becomes more interesting when it explains the effect of a choice instead of merely counting differences."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-01/2c5459dd46c4.svg",
+      "imageAlt": "Original abstract anime & manga illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.viz.com/read",
+          "site": "VIZ",
+          "title": "Read manga",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "tags": [
+        "Anime & Manga",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "2c5459dd46c4-1",
+          "prompt": "What makes an adaptation comparison more informative?",
+          "options": [
+            "Explaining the effect of a creative choice",
+            "Only counting changes",
+            "Assuming every change is a mistake"
+          ],
+          "answer": 0,
+          "explanation": "A printed page and a moving scene organize attention differently. A page lets you choose how long to linger; animation controls duration through movement, sound, and editing. Compare a small passage you can legally access in both forms. Describe one change in emphasis without immediately calling it an improvement or a failure. An adaptation comparison becomes more interesting when it explains the effect of a choice instead of merely counting differences."
+        },
+        {
+          "id": "2c5459dd46c4-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "37af6c7abbb1",
+      "date": "2027-01-01",
+      "category": "anime",
+      "title": "Anime & Manga reading desk: Happy New Year From Around the Anime World: Counting Sheep Part II",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2027-01-01",
+      "body": [
+        "On the reading desk: \"Happy New Year From Around the Anime World: Counting Sheep Part II\". The linked source is dated 2027-01-01. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Check the region, format, and official announcement before treating a release date as a promise. For recommendations, separate your taste from a claim about universal quality.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A printed page and a moving scene organize attention differently. A page lets you choose how long to linger; animation controls duration through movement, sound, and editing."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Anime & Manga",
+        "reading desk"
+      ],
+      "image": "content/2027-01-01/37af6c7abbb1.svg",
+      "imageAlt": "Original paper-and-shapes illustration for anime & manga",
+      "sources": [
+        {
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-ii/.245372",
+          "site": "Anime & Manga source",
+          "title": "Happy New Year From Around the Anime World: Counting Sheep Part II",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        },
+        {
+          "url": "https://www.viz.com/read",
+          "site": "VIZ",
+          "title": "Read manga",
+          "retrievedAt": "2027-01-01T11:04:00.461052+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "37af6c7abbb1-1",
+          "prompt": "What makes an adaptation comparison more informative?",
+          "options": [
+            "Explaining the effect of a creative choice",
+            "Only counting changes",
+            "Assuming every change is a mistake"
+          ],
+          "answer": 0,
+          "explanation": "A printed page and a moving scene organize attention differently. A page lets you choose how long to linger; animation controls duration through movement, sound, and editing. Compare a small passage you can legally access in both forms. Describe one change in emphasis without immediately calling it an improvement or a failure. An adaptation comparison becomes more interesting when it explains the effect of a choice instead of merely counting differences."
+        },
+        {
+          "id": "37af6c7abbb1-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    }
+  ],
+  "conceptId": "bbcb5f91e719",
+  "ideaId": "05aaf3a84a8a"
+}

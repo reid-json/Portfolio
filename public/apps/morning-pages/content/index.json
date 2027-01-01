@@ -1,5 +1,10 @@
 [
   {
+    "date": "2027-01-01",
+    "count": 14,
+    "sample": false
+  },
+  {
     "date": "2026-12-31",
     "count": 14,
     "sample": false
