@@ -1,0 +1,815 @@
+{
+  "date": "2027-01-02",
+  "sample": false,
+  "generatedAt": "2027-01-02T11:03:29.007658+00:00",
+  "tone": "Warm, curious, practical. An invitation to explore, not a substitute for the source.",
+  "articles": [
+    {
+      "id": "df88c52b62ca",
+      "date": "2027-01-02",
+      "category": "tech",
+      "title": "Choose a small, testable automation",
+      "summary": "A useful automation has a clear input, an observable result, and a visible failure. Start with a repetitive task you already understand rather than a vague goal such as automating everything.",
+      "body": [
+        "A useful automation has a clear input, an observable result, and a visible failure. Start with a repetitive task you already understand rather than a vague goal such as automating everything.",
+        "Sketch the steps as a checklist. Decide which steps need credentials and what should happen if a source is unavailable. Run the checklist manually once, automate it, and inspect the resulting files. The real measure of success is not whether a job turns green, but whether its output is correct and recoverable."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-02/df88c52b62ca.svg",
+      "imageAlt": "Original abstract tech illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://docs.github.com/en/actions/about-github-actions/understanding-github-actions",
+          "site": "GitHub Docs",
+          "title": "Understanding GitHub Actions",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "df88c52b62ca-1",
+          "prompt": "What should a reliable automation make visible?",
+          "options": [
+            "Only successful runs",
+            "Its failures and resulting output",
+            "As little information as possible"
+          ],
+          "answer": 1,
+          "explanation": "A useful automation has a clear input, an observable result, and a visible failure. Start with a repetitive task you already understand rather than a vague goal such as automating everything. Sketch the steps as a checklist. Decide which steps need credentials and what should happen if a source is unavailable. Run the checklist manually once, automate it, and inspect the resulting files. The real measure of success is not whether a job turns green, but whether its output is correct and recoverable."
+        },
+        {
+          "id": "df88c52b62ca-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "8540bc570f5e",
+      "date": "2027-01-02",
+      "category": "tech",
+      "title": "Tech reading desk: APOD: 2027 January 2 \u2013 Galaxies in Space",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2027-01-02",
+      "body": [
+        "On the reading desk: \"APOD: 2027 January 2 \u2013 Galaxies in Space\". The linked source is dated 2027-01-02. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Separate what was demonstrated from what is promised. Look for the measurement, the comparison, and the constraints before deciding what a new technology changes.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A useful automation has a clear input, an observable result, and a visible failure. Start with a repetitive task you already understand rather than a vague goal such as automating everything."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Tech",
+        "reading desk"
+      ],
+      "image": "content/2027-01-02/8540bc570f5e.svg",
+      "imageAlt": "Original paper-and-shapes illustration for tech",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+          "site": "Tech source",
+          "title": "APOD: 2027 January 2 \u2013 Galaxies in Space",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        },
+        {
+          "url": "https://docs.github.com/en/actions/about-github-actions/understanding-github-actions",
+          "site": "GitHub Docs",
+          "title": "Understanding GitHub Actions",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "8540bc570f5e-1",
+          "prompt": "What should a reliable automation make visible?",
+          "options": [
+            "Only successful runs",
+            "Its failures and resulting output",
+            "As little information as possible"
+          ],
+          "answer": 1,
+          "explanation": "A useful automation has a clear input, an observable result, and a visible failure. Start with a repetitive task you already understand rather than a vague goal such as automating everything. Sketch the steps as a checklist. Decide which steps need credentials and what should happen if a source is unavailable. Run the checklist manually once, automate it, and inspect the resulting files. The real measure of success is not whether a job turns green, but whether its output is correct and recoverable."
+        },
+        {
+          "id": "8540bc570f5e-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "43ac84ae07f4",
+      "date": "2027-01-02",
+      "category": "coding",
+      "title": "Concept of the Day: a test needs a prediction",
+      "summary": "Running code and seeing output is not yet a test. A test compares an observed result with a stated expectation. Make the expectation precise enough that a plausible mistake would fail it.",
+      "body": [
+        "Running code and seeing output is not yet a test. A test compares an observed result with a stated expectation. Make the expectation precise enough that a plausible mistake would fail it.",
+        "Start with the simplest meaningful case, then add a boundary case and an invalid input. Resist writing assertions that merely repeat the implementation. A useful test describes the contract a future version must preserve."
+      ],
+      "code": "import test from 'node:test';\nimport assert from 'node:assert/strict';\nconst level = xp => Math.floor(xp / 100) + 1;\ntest('level changes at 100 XP', () => {\n  assert.equal(level(99), 1);\n  assert.equal(level(100), 2);\n});",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-02/43ac84ae07f4.svg",
+      "imageAlt": "Original abstract programming illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://nodejs.org/api/test.html",
+          "site": "Node.js",
+          "title": "Test runner",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "tags": [
+        "Programming",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "43ac84ae07f4-1",
+          "prompt": "What turns a run into a useful automated test?",
+          "options": [
+            "Printing a result",
+            "Comparing the result to a precise expectation",
+            "Running it twice"
+          ],
+          "answer": 1,
+          "explanation": "Running code and seeing output is not yet a test. A test compares an observed result with a stated expectation. Make the expectation precise enough that a plausible mistake would fail it. Start with the simplest meaningful case, then add a boundary case and an invalid input. Resist writing assertions that merely repeat the implementation. A useful test describes the contract a future version must preserve."
+        },
+        {
+          "id": "43ac84ae07f4-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "3f9db7e606be",
+      "date": "2027-01-02",
+      "category": "coding",
+      "title": "Concept of the Day: a set answers a different question",
+      "summary": "A list records a sequence; a set records membership without duplicates. Choose based on the question your program needs to answer. If you are tracking which articles have been read, membership is usually the important part.",
+      "body": [
+        "A list records a sequence; a set records membership without duplicates. Choose based on the question your program needs to answer. If you are tracking which articles have been read, membership is usually the important part.",
+        "Try adding the same string twice, then inspect the size. Notice that choosing a set does not automatically promise a particular iteration order; that depends on the implementation. State your ordering requirement explicitly before picking a concrete class.",
+        "When reviewing code, look for repeated membership checks and accidental duplicate entries. A good collection choice can express the business rule directly. It does not eliminate the need to think about equality, mutability, or concurrency: those are separate design questions."
+      ],
+      "code": "import java.util.HashSet;\nclass Main {\n  public static void main(String[] args) {\n    var read = new HashSet<String>();\n    read.add(\"morning\");\n    read.add(\"morning\");\n    System.out.println(read.size()); // 1\n  }\n}",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-02/3f9db7e606be.svg",
+      "imageAlt": "Original abstract programming illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Set.html",
+          "site": "Oracle Java",
+          "title": "Set interface",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "tags": [
+        "Programming",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "3f9db7e606be-1",
+          "prompt": "What does a Set prevent?",
+          "options": [
+            "Duplicate elements",
+            "All mutation",
+            "Every kind of ordering"
+          ],
+          "answer": 0,
+          "explanation": "A list records a sequence; a set records membership without duplicates. Choose based on the question your program needs to answer. If you are tracking which articles have been read, membership is usually the important part. Try adding the same string twice, then inspect the size. Notice that choosing a set does not automatically promise a particular iteration order; that depends on the implementation. State your ordering requirement explicitly before picking a concrete class."
+        },
+        {
+          "id": "3f9db7e606be-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "1c5065addc09",
+      "date": "2027-01-02",
+      "category": "guitar",
+      "title": "Build a practice loop with a finish line",
+      "summary": "A small practice goal gives attention somewhere to land. Replace practice guitar with play this transition comfortably three times, or hear the difference between these two chord voicings.",
+      "body": [
+        "A small practice goal gives attention somewhere to land. Replace practice guitar with play this transition comfortably three times, or hear the difference between these two chord voicings.",
+        "Use a short warm-up, one focused problem, and a little time making music you enjoy. Write a sentence about the problem you want to revisit. This is a planning exercise, not a prescription: adjust the session to your experience and stop if you feel pain."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-02/1c5065addc09.svg",
+      "imageAlt": "Original abstract guitar illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.justinguitar.com/guitar-lessons",
+          "site": "JustinGuitar",
+          "title": "Guitar lessons",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "tags": [
+        "Guitar",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "1c5065addc09-1",
+          "prompt": "Which is the clearest practice goal?",
+          "options": [
+            "Become great today",
+            "Play one transition comfortably three times",
+            "Never make a mistake"
+          ],
+          "answer": 1,
+          "explanation": "A small practice goal gives attention somewhere to land. Replace practice guitar with play this transition comfortably three times, or hear the difference between these two chord voicings. Use a short warm-up, one focused problem, and a little time making music you enjoy. Write a sentence about the problem you want to revisit. This is a planning exercise, not a prescription: adjust the session to your experience and stop if you feel pain."
+        },
+        {
+          "id": "1c5065addc09-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "9743e72e2650",
+      "date": "2027-01-02",
+      "category": "guitar",
+      "title": "Guitar reading desk: Their first single was so bad, the label pulled 10,000 copies. Yet they went...",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2027-01-02",
+      "body": [
+        "On the reading desk: \"Their first single was so bad, the label pulled 10,000 copies. Yet they went...\". The linked source is dated 2027-01-02. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Turn inspiration into a small practice experiment. Choose one sound or technique, slow it down until it is comfortable, and listen to a recording rather than judging by speed.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A small practice goal gives attention somewhere to land. Replace practice guitar with play this transition comfortably three times, or hear the difference between these two chord voicings."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Guitar",
+        "reading desk"
+      ],
+      "image": "content/2027-01-02/9743e72e2650.svg",
+      "imageAlt": "Original paper-and-shapes illustration for guitar",
+      "sources": [
+        {
+          "url": "https://www.guitarworld.com/artists/bands/the-story-of-cream-early-years",
+          "site": "Guitar source",
+          "title": "Their first single was so bad, the label pulled 10,000 copies. Yet they went on to be one of the most influential supergroups in music history",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        },
+        {
+          "url": "https://www.justinguitar.com/guitar-lessons",
+          "site": "JustinGuitar",
+          "title": "Guitar lessons",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "9743e72e2650-1",
+          "prompt": "Which is the clearest practice goal?",
+          "options": [
+            "Become great today",
+            "Play one transition comfortably three times",
+            "Never make a mistake"
+          ],
+          "answer": 1,
+          "explanation": "A small practice goal gives attention somewhere to land. Replace practice guitar with play this transition comfortably three times, or hear the difference between these two chord voicings. Use a short warm-up, one focused problem, and a little time making music you enjoy. Write a sentence about the problem you want to revisit. This is a planning exercise, not a prescription: adjust the session to your experience and stop if you feel pain."
+        },
+        {
+          "id": "9743e72e2650-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "7fdb28110e7a",
+      "date": "2027-01-02",
+      "category": "music",
+      "title": "Make a listening journal, not a rating machine",
+      "summary": "A rating compresses an experience into a number. A listening note preserves something you can return to: a particular sound, a surprising entrance, or a feeling that changed on a second listen.",
+      "body": [
+        "A rating compresses an experience into a number. A listening note preserves something you can return to: a particular sound, a surprising entrance, or a feeling that changed on a second listen.",
+        "Choose one unfamiliar record from a verified release source. Write three observations and one question, without ranking it. Later, revisit just one section. The purpose is to make curiosity repeatable, not to turn leisure into homework."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-02/7fdb28110e7a.svg",
+      "imageAlt": "Original abstract new music illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://learningmusic.ableton.com/",
+          "site": "Ableton",
+          "title": "Learning Music",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "tags": [
+        "New Music",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "7fdb28110e7a-1",
+          "prompt": "Which note is most useful for a later listening session?",
+          "options": [
+            "A concrete observation and a question",
+            "Only a number with no context",
+            "A claim that everyone must agree"
+          ],
+          "answer": 0,
+          "explanation": "A rating compresses an experience into a number. A listening note preserves something you can return to: a particular sound, a surprising entrance, or a feeling that changed on a second listen. Choose one unfamiliar record from a verified release source. Write three observations and one question, without ranking it. Later, revisit just one section. The purpose is to make curiosity repeatable, not to turn leisure into homework."
+        },
+        {
+          "id": "7fdb28110e7a-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "716232e923bb",
+      "date": "2027-01-02",
+      "category": "music",
+      "title": "New Music reading desk: Magazine Beach Announce Breakup, Release Surprise Final Album Julie Shrine",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2027-01-01",
+      "body": [
+        "On the reading desk: \"Magazine Beach Announce Breakup, Release Surprise Final Album Julie Shrine\". The linked source is dated 2027-01-01. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Listen once without multitasking. Then revisit the arrangement: which instrument establishes the pulse, what changes between sections, and which sound creates the emotional center?",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A rating compresses an experience into a number. A listening note preserves something you can return to: a particular sound, a surprising entrance, or a feeling that changed on a second listen."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "New Music",
+        "reading desk"
+      ],
+      "image": "content/2027-01-02/716232e923bb.svg",
+      "imageAlt": "Original paper-and-shapes illustration for new music",
+      "sources": [
+        {
+          "url": "https://stereogum.com/2689071/magazine-beach-share-surprise-new-album-julie-shrine/music/",
+          "site": "New Music source",
+          "title": "Magazine Beach Announce Breakup, Release Surprise Final Album Julie Shrine",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        },
+        {
+          "url": "https://learningmusic.ableton.com/",
+          "site": "Ableton",
+          "title": "Learning Music",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "716232e923bb-1",
+          "prompt": "Which note is most useful for a later listening session?",
+          "options": [
+            "A concrete observation and a question",
+            "Only a number with no context",
+            "A claim that everyone must agree"
+          ],
+          "answer": 0,
+          "explanation": "A rating compresses an experience into a number. A listening note preserves something you can return to: a particular sound, a surprising entrance, or a feeling that changed on a second listen. Choose one unfamiliar record from a verified release source. Write three observations and one question, without ranking it. Later, revisit just one section. The purpose is to make curiosity repeatable, not to turn leisure into homework."
+        },
+        {
+          "id": "716232e923bb-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "af38507a73ee",
+      "date": "2027-01-02",
+      "category": "philosophy",
+      "title": "Idea of the Day: a definition can do hidden work",
+      "summary": "Arguments sometimes appear to disagree about a fact when the speakers are using a key word differently. Before adding more reasons, try explaining how each speaker is using that word.",
+      "body": [
+        "Arguments sometimes appear to disagree about a fact when the speakers are using a key word differently. Before adding more reasons, try explaining how each speaker is using that word.",
+        "Pick a term from today's reading. Give an example that fits, an example that does not, and a difficult boundary case. A working definition should help you reason, not merely replace one unfamiliar word with several others. Keep a note of where the definition stops being helpful."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-02/af38507a73ee.svg",
+      "imageAlt": "Original abstract philosophy & reading illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/definitions/",
+          "site": "Stanford Encyclopedia of Philosophy",
+          "title": "Definitions",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "tags": [
+        "Philosophy & Reading",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "af38507a73ee-1",
+          "prompt": "What can a boundary case reveal?",
+          "options": [
+            "Where a definition becomes difficult to apply",
+            "That all definitions are useless",
+            "Only a spelling mistake"
+          ],
+          "answer": 0,
+          "explanation": "Arguments sometimes appear to disagree about a fact when the speakers are using a key word differently. Before adding more reasons, try explaining how each speaker is using that word. Pick a term from today's reading. Give an example that fits, an example that does not, and a difficult boundary case. A working definition should help you reason, not merely replace one unfamiliar word with several others. Keep a note of where the definition stops being helpful."
+        },
+        {
+          "id": "af38507a73ee-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "a7dea4630549",
+      "date": "2027-01-02",
+      "category": "philosophy",
+      "title": "Philosophy & Reading reading desk: Mini-Heap",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2026-12-30",
+      "body": [
+        "On the reading desk: \"Mini-Heap\". The linked source is dated 2026-12-30. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Write the claim in your own words, identify its strongest reason, and imagine a fair objection. Understanding an argument does not require agreeing with it.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: Arguments sometimes appear to disagree about a fact when the speakers are using a key word differently. Before adding more reasons, try explaining how each speaker is using that word."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Philosophy & Reading",
+        "reading desk"
+      ],
+      "image": "content/2027-01-02/a7dea4630549.svg",
+      "imageAlt": "Original paper-and-shapes illustration for philosophy & reading",
+      "sources": [
+        {
+          "url": "https://dailynous.com/2026/12/30/mini-heap-745/",
+          "site": "Philosophy & Reading source",
+          "title": "Mini-Heap",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/definitions/",
+          "site": "Stanford Encyclopedia of Philosophy",
+          "title": "Definitions",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "a7dea4630549-1",
+          "prompt": "What can a boundary case reveal?",
+          "options": [
+            "Where a definition becomes difficult to apply",
+            "That all definitions are useless",
+            "Only a spelling mistake"
+          ],
+          "answer": 0,
+          "explanation": "Arguments sometimes appear to disagree about a fact when the speakers are using a key word differently. Before adding more reasons, try explaining how each speaker is using that word. Pick a term from today's reading. Give an example that fits, an example that does not, and a difficult boundary case. A working definition should help you reason, not merely replace one unfamiliar word with several others. Keep a note of where the definition stops being helpful."
+        },
+        {
+          "id": "a7dea4630549-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "baf4b62f7963",
+      "date": "2027-01-02",
+      "category": "health",
+      "title": "Give movement a place in the day",
+      "summary": "A plan is easier to follow when it connects to an ordinary part of the day. Instead of designing an ideal week from scratch, look for a realistic opportunity to move that suits your ability and circumstances.",
+      "body": [
+        "A plan is easier to follow when it connects to an ordinary part of the day. Instead of designing an ideal week from scratch, look for a realistic opportunity to move that suits your ability and circumstances.",
+        "Write down one possible cue, such as finishing lunch, and one comfortable activity. This is a planning exercise rather than a personal exercise prescription. Use authoritative guidance for general recommendations and a qualified professional for individual limitations or symptoms."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-02/baf4b62f7963.svg",
+      "imageAlt": "Original abstract training & health illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+          "site": "World Health Organization",
+          "title": "Physical activity",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "tags": [
+        "Training & Health",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "baf4b62f7963-1",
+          "prompt": "What makes an activity plan more concrete?",
+          "options": [
+            "A realistic cue and an appropriate activity",
+            "A promise never to miss a day",
+            "Ignoring individual circumstances"
+          ],
+          "answer": 0,
+          "explanation": "A plan is easier to follow when it connects to an ordinary part of the day. Instead of designing an ideal week from scratch, look for a realistic opportunity to move that suits your ability and circumstances. Write down one possible cue, such as finishing lunch, and one comfortable activity. This is a planning exercise rather than a personal exercise prescription. Use authoritative guidance for general recommendations and a qualified professional for individual limitations or symptoms."
+        },
+        {
+          "id": "baf4b62f7963-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "cf6a83c29f6c",
+      "date": "2027-01-02",
+      "category": "health",
+      "title": "Training & Health reading desk: A natural compound in green tea may help build muscle and fight fat",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2027-01-01",
+      "body": [
+        "On the reading desk: \"A natural compound in green tea may help build muscle and fight fat\". The linked source is dated 2027-01-01. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Ask who was studied, what was measured, and whether the result applies to your circumstances. One study is a starting point for questions, not a personal training prescription.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A plan is easier to follow when it connects to an ordinary part of the day. Instead of designing an ideal week from scratch, look for a realistic opportunity to move that suits your ability and circumstances."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Training & Health",
+        "reading desk"
+      ],
+      "image": "content/2027-01-02/cf6a83c29f6c.svg",
+      "imageAlt": "Original paper-and-shapes illustration for training & health",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
+          "site": "Training & Health source",
+          "title": "A natural compound in green tea may help build muscle and fight fat",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+          "site": "World Health Organization",
+          "title": "Physical activity",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "cf6a83c29f6c-1",
+          "prompt": "What makes an activity plan more concrete?",
+          "options": [
+            "A realistic cue and an appropriate activity",
+            "A promise never to miss a day",
+            "Ignoring individual circumstances"
+          ],
+          "answer": 0,
+          "explanation": "A plan is easier to follow when it connects to an ordinary part of the day. Instead of designing an ideal week from scratch, look for a realistic opportunity to move that suits your ability and circumstances. Write down one possible cue, such as finishing lunch, and one comfortable activity. This is a planning exercise rather than a personal exercise prescription. Use authoritative guidance for general recommendations and a qualified professional for individual limitations or symptoms."
+        },
+        {
+          "id": "cf6a83c29f6c-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    },
+    {
+      "id": "09096fe61a26",
+      "date": "2027-01-02",
+      "category": "anime",
+      "title": "Build a watch list you can actually use",
+      "summary": "A long watch list can become a second inbox. Give each entry a short reason for saving it, a verified place to watch, and a rough sense of the commitment involved.",
+      "body": [
+        "A long watch list can become a second inbox. Give each entry a short reason for saving it, a verified place to watch, and a rough sense of the commitment involved.",
+        "Keep a small next-up list separate from a someday list. After trying an episode, update your note honestly rather than forcing yourself to finish. Check availability on the official service in your region; a listing is not a guarantee that every reader can access the same catalog."
+      ],
+      "code": "",
+      "label": "From the archives",
+      "archiveReason": "A foundational skill worth revisiting in today's reading.",
+      "image": "content/2027-01-02/09096fe61a26.svg",
+      "imageAlt": "Original abstract anime & manga illustration with paper, a circle and flowing shapes",
+      "sources": [
+        {
+          "url": "https://www.crunchyroll.com/videos/new",
+          "site": "Crunchyroll",
+          "title": "New anime videos",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "tags": [
+        "Anime & Manga",
+        "evergreen",
+        "practice"
+      ],
+      "quiz": [
+        {
+          "id": "09096fe61a26-1",
+          "prompt": "What adds useful context to a watch-list entry?",
+          "options": [
+            "A reason for saving it and a verified official listing",
+            "An unlimited pile with no notes",
+            "Assuming access is identical worldwide"
+          ],
+          "answer": 0,
+          "explanation": "A long watch list can become a second inbox. Give each entry a short reason for saving it, a verified place to watch, and a rough sense of the commitment involved. Keep a small next-up list separate from a someday list. After trying an episode, update your note honestly rather than forcing yourself to finish. Check availability on the official service in your region; a listing is not a guarantee that every reader can access the same catalog."
+        },
+        {
+          "id": "09096fe61a26-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ],
+      "readMinutes": 1
+    },
+    {
+      "id": "d70c709588b9",
+      "date": "2027-01-02",
+      "category": "anime",
+      "title": "Anime & Manga reading desk: Finnish Creator Enewald's The White Witch Runs Beneath a Starless Sky Manga Launches in...",
+      "summary": "A recent source to explore, with an original reading lens and a small exercise.",
+      "label": "Fresh reading",
+      "archiveReason": "",
+      "published": "2027-01-02",
+      "body": [
+        "On the reading desk: \"Finnish Creator Enewald's The White Witch Runs Beneath a Starless Sky Manga Launches in...\". The linked source is dated 2027-01-02. Open it for the reporting, details, and any subsequent updates. This page is a reading companion, not an AI-generated news summary.",
+        "Check the region, format, and official announcement before treating a release date as a promise. For recommendations, separate your taste from a claim about universal quality.",
+        "Your five-minute exercise: read the source, write down one detail you learned and one question it left open. Keep the author's reporting separate from your interpretation. Save a note below so you can revisit the question later.",
+        "A foundational connection: A long watch list can become a second inbox. Give each entry a short reason for saving it, a verified place to watch, and a rough sense of the commitment involved."
+      ],
+      "code": "",
+      "readMinutes": 2,
+      "tags": [
+        "Anime & Manga",
+        "reading desk"
+      ],
+      "image": "content/2027-01-02/d70c709588b9.svg",
+      "imageAlt": "Original paper-and-shapes illustration for anime & manga",
+      "sources": [
+        {
+          "url": "https://www.animenewsnetwork.com/news/2027-01-02/finnish-creator-enewald-the-white-witch-runs-beneath-a-starless-sky-manga-launches-in-comic-zenon/.245353",
+          "site": "Anime & Manga source",
+          "title": "Finnish Creator Enewald's The White Witch Runs Beneath a Starless Sky Manga Launches in Comic Zenon",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        },
+        {
+          "url": "https://www.crunchyroll.com/videos/new",
+          "site": "Crunchyroll",
+          "title": "New anime videos",
+          "retrievedAt": "2027-01-02T11:03:29.007658+00:00"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "d70c709588b9-1",
+          "prompt": "What adds useful context to a watch-list entry?",
+          "options": [
+            "A reason for saving it and a verified official listing",
+            "An unlimited pile with no notes",
+            "Assuming access is identical worldwide"
+          ],
+          "answer": 0,
+          "explanation": "A long watch list can become a second inbox. Give each entry a short reason for saving it, a verified place to watch, and a rough sense of the commitment involved. Keep a small next-up list separate from a someday list. After trying an episode, update your note honestly rather than forcing yourself to finish. Check availability on the official service in your region; a listing is not a guarantee that every reader can access the same catalog."
+        },
+        {
+          "id": "d70c709588b9-2",
+          "prompt": "What is the best next step after this reading?",
+          "options": [
+            "Treat a short article as the final authority",
+            "Open the cited source and try the reflection exercise",
+            "Assume every detail applies to everyone"
+          ],
+          "answer": 1,
+          "explanation": "Follow the source, examine its context, and use the exercise to form your own questions."
+        }
+      ]
+    }
+  ],
+  "conceptId": "43ac84ae07f4",
+  "ideaId": "af38507a73ee"
+}
